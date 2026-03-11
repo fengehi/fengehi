@@ -1,5 +1,5 @@
 ## Hi there 👋
-p align="center">
+<p align="center">
   <img src="https://raw.githubusercontent.com/Hifza-Khalid/C-Projects/main/Github_Banner.gif" alt="Github Banner">
 </p>
 
